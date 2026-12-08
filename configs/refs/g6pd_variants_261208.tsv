@@ -12,7 +12,7 @@ X	154536156	A>G	Aures	143T>C	Ile>Thr	3	III	Algeria, Tunisia	13,14		10	Amp3
 X	154536151	G>A	Kambos	148C>T	Pro>Ser	3	III	Cyprus	15		11	Amp3
 X	154536045	C>G	Kozukata	159G>C	Trp>Cys	4	I	China	16		12	Amp3
 X	154536035	G>A	Kamogawa	169C>T	Arg>Trp	4	II	China	16		13	Amp3
-X	154536034	C>T	Palestrina	170G>A	Arg>Glu	4	III	Italy	1		14	Amp3
+X	154536034	C>T	Palestrina	170G>A	Arg>Gln	4	III	Italy	1		14	Amp3
 X	154536032	C>T	Metaponto	172G>A	Asp>Asn	4	III	Italy	17		15	Amp3
 X	154536031	T>C	Ho Chi Minh	173A>G	Asp>Gly	4	III	Vietnam (Kinh)	18		16	Amp3
 X	154536025	A>G	Costanzo	179T>C	Leu>Pro	4	II	Italy	1		17	Amp3
@@ -21,7 +21,7 @@ X	154536019	G>A	Musashino	185C>T	Pro>Leu	4	III	Japan	20		19	Amp3
 X	154536017	C>T	Pingtun	187G>A	Glu>Lys	4	III/IV	Taiwan	21		20	Amp3
 X	154536011	T>C	Mexico DF	193A>G	Thr>Ala	4	NR	Mexico	22		21	Amp3
 X	154536008	A>T	Songklanagarind	196T>A	Phe>Ile	4	II	Thailand	23		22	Amp3
-X	154536007	A>T	Bahia	197T>A	Phe>Thr	4	II	Brazil	24		23	Amp3
+X	154536007	A>T	Bahia	197T>A	Phe>Tyr	4	II	Brazil	24		23	Amp3
 X	154536007	A>C	Vietnam 2	197T>G	Phe>Cys	4	NR	Vietnam	3		24	Amp3
 X	154536002	C>T	Asahi	202G>A	Val>Met	4	III	China	25		25	Amp3
 X	154535996	A>G	Namoru	208T>C	Tyr>His	4	II	Vanautu Archipelago	26		26	Amp3
@@ -62,7 +62,7 @@ X	154534447	T>A	Chikugo	535A>T	Ser>Cys	6	I	Japan	60		60	Amp3
 X	154534446	C>T	Gaza	536G>A	Ser>Asn	6	NR	Palestine	61		61	Amp3
 X	154534440	T>A	Malaga	542A>T	Asp>Val	6	III	Spain	62		62	Amp3
 X	154534431	G>A	Dindori	551C>T	Ser>Phe	6	II	Central India (Gond Tribe)	63		63	Amp3
-X	154534419	G>A	Mediterranean, Dallas,  Sassari	563C>T	Ser>Phe	6	II	Mediterranean	64		64	Amp3
+X	154534419	G>A	Mediterranean, Dallas, Sassari	563C>T	Ser>Phe	6	II	Mediterranean	64		64	Amp3
 X	154534409	G>C	Pedoplis-Ckaro	573C>G	Phe>Leu	6	I	Georgia	65		65	Amp3
 X	154534400	G>C	No name	582C>G	Asp>Glu	6	NR		66		66	Amp3
 X	154534397	C>G	Tainan	585G>C	Gln>His	6	NR	Taiwan	21		67	Amp3
@@ -84,7 +84,7 @@ X	154534114	C>G	Shanghai	691G>C	Ala>Pro	7	NR	Chinese	82		82	Amp3
 X	154534110	C>T	Asahikawa	695G>A	Cys>Tyr	7	I	Japan	83		83	Amp3
 X	154534102	G>A	Nanning	703C>T	Leu>Phe	7	III	China	46		84	Amp3
 X	154534092	T>C	Durham	713A>G	Lys>Arg	7	I	USA	84		85	Amp3
-X	154534068	C>A	Tunisia	737T>C	Arg>Leu	7	III	Tunisia	85		86	Amp3
+X	154534068	C>A	Tunisia	737G>T	Arg>Leu	7	III	Tunisia	85		86	Amp3
 X	154534062	C>T	Chiayi	743G>A	Gly>Asp	7	NR	Taiwan	21		87	Amp3
 X	154534036	G>C	Wayne	769C>G	Arg>Gly	7	I	USA	86		88	Amp3
 X	154534035	C>A	Zacatecas	770G>T	Arg>Leu	7	I	Mexico	38		89	Amp3
@@ -216,7 +216,7 @@ X	154535269	G>A	Crispim	384C>T	Leu>Pro	5	II	Brazil (Amazone)	19		206	Amp3
 X	154535270	A>G	Crispim	383T>C	Leu>Pro	5	II	Brazil (Amazone)	19		206	Amp3
 X	154535274	C>A	Crispim	379G>T	Ala>Ser	5	II	Brazil (Amazone)	19		206	Amp3
 X	154535278	C>A	Crispim	375G>T	Met>Ile	5	II	Brazil (Amazone)	19		206	Amp3
-X	154535190	G>C	Acrokorinthos	463C>G	His>Asp	12	II	Greece	146		207	Amp3
+X	154535190	G>C	Acrokorinthos	463C>G	His>Asp	5	II	Greece	146		207	Amp3
 X	154535277	T>C	Acrokorinthos	376A>G	Asn>Asp	5	II	Greece	146		207	Amp3
 X	154534440	T>A	Santamaria	542A>T	Asp>Val	6	II	Costa Rica, Italy,	159,160		208	Amp3
 X	154535277	T>C	Santamaria	376A>G	Asn>Asp	5	II	Costa Rica, Italy,	159,160		208	Amp3
@@ -240,4 +240,35 @@ X	154533122	C>T	Viangchan + Mahidol	871G>A	Val>Met	9	II/III	Thailand	165		217	Am
 X	154534495	C>T	Viangchan + Mahidol	487G>A	Gly>Ser	6	II/III	Thailand	165		217	Amp3
 X	154532390	G>A	Viangchan + Union	1360C>T	Arg>Cys	11	II/III	Thailand	165		218	Amp3
 X	154533122	C>T	Viangchan + Union	871G>A	Val>Met	9	II/III	Thailand	165		218	Amp3
-X	154532410	C>A	Jiangxi	1340G>T	Gly>Val	11					219	Amp3
+X	154532410	C>A	Jiangxi	1340G>T	Gly>Val	11		China			219	Amp3
+X	154536026	G>C	China-I	178C>G	Leu>Val	4		China	10.1038/s41598-017-17667-6		220	Amp3
+X	154532668	G>A	India-II	1186C>T	Pro>Ser	10		India	10.1007/s12288-019-01205-7		221	Amp3
+X	154534108	C>G	China-II	697G>C	Val>Leu	7		China	10.1016/j.cca.2019.04.074		222	Amp3
+X	154532738	C>T	Ethiopia	1116G>A	Gln=	10		Ethiopia	10.1186/s12936-019-2981-x	silent, not single missense	223	Amp3
+X	154532273	G>A	India-III	1372C>T	Leu>Phe	12		India	10.1007/s12288-019-01205-7		224	Amp3
+X	154534066	C>T	Taiwan	739G>A	Gly>Arg	7		Taiwan Province of China	10.1016/j.cca.2020.03.010		225	Amp3
+X	154534035	C>T	Argentina	770G>A	Arg>Gln	7		Argentina	10.1016/j.clinbiochem.2020.04.007		226	Amp3
+X	154532965	T>G	China-III	1028A>C	Tyr>Ser	9		China	10.1159/000516808		227	Amp3
+X	154535978	T>G	China-IV	226A>C	Thr>Pro	4		China	10.1159/000516808		228	Amp3
+X	154535201	G>C	China-V	452C>G	Thr>Ser	5		China	10.1159/000516808		229	Amp3
+X	154535193	T>C	China-VI	460A>G	Ile>Val	5		China	10.1159/000516808		230	Amp3
+X	154535188	G>C	China-VII	465C>G	His>Gln	5		China	10.1159/000516808		231	Amp3
+X	154534407	C>T	China-VIII	575G>A	Arg>His	6		China	10.1159/000516808		232	Amp3
+X	154534492	A>G	China-IX	490T>C	Trp>Arg	6		China	10.1016/j.clinbiochem.2021.04.012		233	Amp3
+X	154535348	A>G	Thailand	305T>C	Phe>Ser	5		Thailand	10.4084/mjhid.2021.029		234	Amp3
+X	154532702	C>G	US	1152G>C	Gln>His	10		United States of America	10.1371/journal.pone.0257560		235	Amp3
+X	154536147	G>A	China-X	152C>T	Thr>Ile	3		China	10.3389/fgene.2022.994015		236	Amp3
+X	154546107	G>A	China-XI	49C>T	Arg>Trp	2		China	10.3389/fgene.2022.994015		237	Amp1
+X	154534114	C>T	China-XII	691G>A	Ala>Thr	7		China	10.3389/fgene.2022.994015		238	Amp3
+X	154533583	T>A	China-XIII	857A>T	Asp>Val	8		China	10.3389/fgene.2022.994015		239	Amp3
+X	154533011	C>T	China-XIV	982G>A	Val>Met	9		China	10.3389/fgene.2022.994015		240	Amp3
+X	154535283	G>A	India-I	370C>T	His>Tyr	5		Haiti	10.4269/ajtmh.22-0375		241	Amp3
+X	154532207	T>A	China-XV	1438A>T	Ile>Phe	12		China	10.1186/s40246-023-00473-9		242	Amp3
+X	154533047	C>T	China-XVI	946G>A	Gly>Ser	9		China	10.1186/s40246-023-00473-9		243	Amp3
+X	154532257	C>A	India-IV	1388G>T	Arg>Leu	12		India	10.1007/s11686-024-00883-2		244	Amp3
+X	154532247	G>A	India-V	1398C>T	Thr=	12		India	10.1007/s11686-024-00883-2	silent, not single missense	245	Amp3
+X	154532438	C>T	China-XVII	1312G>A	Glu>Lys	11		China	10.1111/vox.13708		246	Amp3
+X	154535249	T>A	China-XVIII	404A>T	Asn>Ile	5		China	10.3389/fimmu.2025.1472474		247	Amp3
+X	154535174	C>T	China-XIX	479G>A	Ser>Asn	5		China	10.3389/fimmu.2025.1472474		248	Amp3
+X	154534392	T>G	India-VI	590A>C	Tyr>Ser	6		India	10.1016/j.jmoldx.2020.01.007		249	Amp3
+X	154532441	A>G	Oman	1309T>C	Tyr>His	11		Oman	10.5001/omj.2023.107		250	Amp3

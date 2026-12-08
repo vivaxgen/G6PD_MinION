@@ -36,9 +36,9 @@ target_regions: configs/refs/g6pd-regions.bed
 interval_dir: configs/refs/range_regions
 amplicon_bed: configs/refs/g6pd_amplicons.bed
 
-variant_info: configs/refs/g6pd_variants_260909.tsv
-target_variants: configs/refs/g6pd_variants_260909.bed
-target_variants_vcf: configs/refs/g6pd_variants_260909.vcf.gz
+variant_info: configs/refs/g6pd_variants_261208.tsv
+target_variants: configs/refs/g6pd_variants_261208.bed
+target_variants_vcf: configs/refs/g6pd_variants_261208.vcf.gz
 phase_info: configs/refs/multiple_missenses.bed
 input_allele_only: False
 keep_final_bam: True
